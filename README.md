@@ -71,6 +71,13 @@ Makes Gnome's OnScreen Keyboard more usable.
 Features:
 * Includes additional buttons: Arrow keys, Esc, Tab, Ctrl, Alt, Super, F1-12
 * Supports key combinations like `Ctrl + C`, `Alt + Tab`, `Ctrl + Shift + C`, etc.
+* Works with **every** keyboard layout automatically — the keys are grafted onto
+  whatever layout GNOME loads, so there's no per-language layout to maintain
+* Configurable placement: a bottom row, or a column down the left/right side,
+  or automatic (bottom in portrait, side column in landscape)
+* Terminal-aware: in a terminal the native layout already provides
+  Esc/Tab/Ctrl/Alt/arrows, so those are dropped and replaced with keys it lacks
+  (Home/End/PgUp/PgDn and the `` | ~ ` / - _ `` symbols)
 * Configurable keyboard size (landscape/portrait)
 * Statusbar indicator to toggle keyboard
 * Works in Gnome password modals
