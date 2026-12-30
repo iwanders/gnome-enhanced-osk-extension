@@ -4,6 +4,12 @@ Forked from https://github.com/cass00/enhanced-osk-gnome-ext, which itself is a 
 
 Forking here to easily be able to modify the key layout used on my NixOS surface. All keyboards ought to have special characters in the same place; 'shift' on the number page should change the numbers to the special characters one would expect, just like pressing shift+number on a real keyboard does.
 
+For gnome 51, cherrypicked [this pr](https://github.com/cass00/enhanced-osk-gnome-ext/pull/18), so these ocmmits:
+- c1f313d914a8e68d39057dd95f96e3c4aea16a49
+- d13dba49ee266a88731c9ec538abcd821196e3c8
+- e98137d0fdfb276e2ee95d4ee33851f9beb90200
+- 037b7366d6e0ada844e919caccc7220972989923
+
 The default gnome on screen keyboard doesn't have this property, there's math symbols on shift number values, and apparently never had it as it came from [some android keymap](https://gitlab.gnome.org/GNOME/gnome-shell/-/commit/52a779e432f16785e78a15404da3fdd6252833c3).Also, who needs `®`, `™` or `∆` in an onscreen keyboard?
 
 Keyboard layers should also not change in width, consistency is key for any input method.
